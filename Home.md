@@ -1,6 +1,6 @@
-### Some hints and tips i already showed on the twitter account @\_LSWC_   (yes, the underscores are part of the handle)
+### Some hints and tips   
 
-* If you would like to change folder, just remove the 'lswc' folder from '.config' and the dialogue appears again after the time that it would normally change your wallpaper. So it can take a few minutes. After that the dialogue appears again asking you which folder filled with jpg files it should use. Now pointed to that folder, LSWC continues to change your wallpaper.
+* If you would like to the change folder, just remove the 'lswc' folder from '.config' and the dialogue appears again after the time that it would normally change your wallpaper. So it can take a few minutes. After that the dialogue appears again asking you which folder filled with jpg files it should use. Now pointed to that folder, LSWC continues to change your wallpaper.
 
 * It doesn't matter if your files have the JPG or jpg extension.
 
@@ -11,3 +11,5 @@
 * Keep your images small by reducing their size with the Nautilus image converter. under 500Kb preferable. Install this converter like this: sudo apt install nautilus-image-converter, push F2 type r and right-click your image and choose 'resize images'.  This way the image is loaded quicker and doesn't take much of your precious memory.
 
 Enjoy!!
+
+twitter account @\_LSWC_ (yes, the underscores are part of the handle)
