@@ -1,4 +1,4 @@
-### Some hints and tips i already showed on the twitter account @\_LSWC_   (# yes, the underscores are part of the handle)
+### Some hints and tips i already showed on the twitter account @\_LSWC_   (yes, the underscores are part of the handle)
 
 * If you would like to change folder, just remove the 'lswc' folder from '.config' and the dialogue appears again after the time that it would normally change your wallpaper. So it can take a few minutes. After that the dialogue appears again asking you which folder filled with jpg files it should use. Now pointed to that folder, LSWC continues to change your wallpaper.
 
