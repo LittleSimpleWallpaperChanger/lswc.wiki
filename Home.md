@@ -8,7 +8,7 @@
 
 * LSWC is written in Python3 so it will last a long time since python2.7 is going to end soon.
 
-* Keep your images small by reducing their size with the Nautilus image converter. under 500Kb preferable. Install this converter like this: sudo apt install nautilus-image-converter, push F2 type r and right-click your image and choose 'resize images'.  This way the image is loaded quicker and doesn't take much of your precious memory.
+* Keep your images small by reducing their size with the Nautilus image converter. under 500Kb preferable. Install this converter like this: sudo apt install nautilus-image-converter, push ALT-F2, type r and right-click your image and choose 'resize images'.  This way the image is loaded quicker and doesn't take much of your precious memory.
 
 Enjoy!!
 
