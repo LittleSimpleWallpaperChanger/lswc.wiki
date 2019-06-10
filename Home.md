@@ -10,6 +10,8 @@
 
 * Keep your images small by reducing their size with the Nautilus image converter. under 500Kb preferable. Install this converter like this: sudo apt install nautilus-image-converter, push ALT-F2, type r and right-click your image and choose 'resize images'.  This way the image is loaded quicker and doesn't take much of your precious memory.
 
-Enjoy!!
+* for some free wallpapers, check out the pictures i made and placed on Pexels here: https://www.pexels.com/@ronald-456158
+
+!!Enjoy!!
 
 twitter account @\_LSWC_ (yes, the underscores are part of the handle)
