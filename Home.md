@@ -1,6 +1,11 @@
-### Some hints and tips   
+**  **First things to do before install !!**   
 
-* If you would like to the change folder, just remove the 'lswc' folder from '.config' and the dialogue appears again after the time that it would normally change your wallpaper. So it can take a few minutes. After that the dialogue appears again asking you which folder filled with jpg files it should use. Now pointed to that folder, LSWC continues to change your wallpaper.
+* check for the folder .config/autostart by typing 'ls -al ~/.config/autostart'. If this folder does not exist create it by typing 'mkdir ~/.config/autostart'.
+* Create a folder with .jpg files in them, later after install you can point Lswc to that folder.
+ 
+### Some hints and tips 
+
+* If you would like to change the folder, just remove the 'lswc' folder from '.config' and the dialogue appears again after the time that it would normally change your wallpaper. So it can take a few minutes. After that the dialogue appears again asking you which folder filled with jpg files it should use. Now pointed to that folder, LSWC continues to change your wallpaper.
 
 * It doesn't matter if your files have the JPG or jpg extension.
 
